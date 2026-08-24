@@ -3,6 +3,10 @@ Welcome to the Github wiki!
 * second
 * third
 
-# blablabla
+# user flow
 
-# blblabla2
+# authorization
+
+# login
+
+# signup
